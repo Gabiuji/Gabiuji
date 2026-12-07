@@ -7,4 +7,4 @@ Graduated in Software Engineering
 *   ✉️  You can contact me at [ogabrieliuji@gmail.com])
 *   ⚡  Software Engineer 
 *   ### Skills 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,androidstudio,java,kotlin,python,firebase,django,spring)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,androidstudio,java,kotlin,python,firebase,django,react)](https://skillicons.dev)
